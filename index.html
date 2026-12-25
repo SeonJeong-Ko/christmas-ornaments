@@ -142,9 +142,9 @@ renderOrnaments(t,base,ht,radius);if(started&&t>=12&&!music){music=true;if(audio
 
 // Set API_ORIGIN to your deployed Vercel URL (e.g. 'https://your-app.vercel.app')
 // so this HTML file can also share the same DB when uploaded to another static site.
-const API_ORIGIN='';
+const API_ORIGIN='https://christmas-ornaments.vercel.app';
 const api=(API_ORIGIN&&location.origin!==API_ORIGIN?API_ORIGIN.replace(/\/+$/,''):'')+'/api/messages';
-const local=location.protocol==='file:'&&!API_ORIGIN;
+const local=location.protocol==='file:';
 const storageKey='christmas-ornaments-v1';
 let messages=[],nodes=[],lastFocus=null,ready=false,loading=false;
 function closePanel(){if(!$('panel').hidden){$('panel').hidden=true;lastFocus?.focus();}}
